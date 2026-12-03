@@ -1,20 +1,12 @@
 <!-- Skills. -->
-
-<h2 align="left">\* Core Skill Set:</h2>
+<h2 align="left">* Core Skill Set:</h2>
 
 <p>A focused overview of technical and professional skills developed through hands-on experience, continuous learning, and real-world problem solving.</p>
 
-
-
 <!-- Frontend Development. -->
-
 <h3 align="left">Frontend Development:</h3>
 
-
-
 <div align="left">
-
-&#x20;<img src="./assets/icons/frontend/html5.svg" width="32" height="32" alt="HTML5" />
-
+ <img src="./assets/icons/frontend/html5.svg" width="32" height="32" alt="HTML5" />
+ <img src="./assets/icons/frontend/css3.svg" width="32" height="32" alt="CSS3" />
 </div>
-
