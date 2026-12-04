@@ -11,3 +11,10 @@
  <img src="./assets/icons/frontend/css3.svg" width="32" height="32" alt="CSS3" />
  <img src="./assets/icons/frontend/javascript.svg" width="32" height="32" alt="Javascript" />
 </div>
+
+<!-- Break. -->
+<br />
+
+<!-- Streak Status. -->
+
+<a href="https://git.io/streak-stats"><img src="https://nirzak-streak-stats.onrender.com?user=devislamme&theme=shades-of-purple" alt="GitHub Streak" /></a>
