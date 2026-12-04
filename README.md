@@ -17,7 +17,7 @@
 
 <!-- Streak Status. -->
 
-<a href="https://git.io/streak-stats"><img src="https://nirzak-streak-stats.onrender.com?user=devislamme&theme=shades-of-purple" alt="GitHub Streak" /></a>
+[![GitHub Streak](https://streak-stats.demolab.com?user=devislamme&theme=react)](https://git.io/streak-stats)
 
 <!-- Contributions Graph. -->
 
