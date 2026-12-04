@@ -1,3 +1,9 @@
+<!-- My Name. -->
+<h1 align="center">Hi! 👋, I'm Islam 🥷🏻</h1>
+
+<!-- Bio. -->
+<p align="center">Software Engineer focused on building products and crafting thoughtful user experiences.</p>
+
 <!-- Skills. -->
 <h2 align="left">* Core Skill Set:</h2>
 
