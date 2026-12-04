@@ -18,3 +18,7 @@
 <!-- Streak Status. -->
 
 <a href="https://git.io/streak-stats"><img src="https://nirzak-streak-stats.onrender.com?user=devislamme&theme=shades-of-purple" alt="GitHub Streak" /></a>
+
+<!-- Contributions Graph. -->
+
+[![devislamme's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=devislamme&theme=react-dark&area=true&hide_border=true&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
