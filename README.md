@@ -9,6 +9,12 @@
 
 <p>A focused overview of technical and professional skills developed through hands-on experience, continuous learning, and real-world problem solving.</p>
 
+<!-- Shields. -->
+<p align="center">
+ <img src="https://komarev.com/ghpvc/?username=devislamme&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+ <img src="https://img.shields.io/github/followers/devislamme" alt="GitHub followers" />
+</p>
+
 <!-- Frontend Development. -->
 <h3 align="left">Frontend Development:</h3>
 
