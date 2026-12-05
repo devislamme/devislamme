@@ -25,6 +25,9 @@
  <a href="mailto:devislam.me@gmail.com" target="_blank">
   <img src="./assets/icons/social/gmail.svg" width="32" height="32" alt="Gmail" />
  </a>
+ <a href="https://www.linkedin.com/in/devislam-me/" target="_blank">
+  <img src="./assets/icons/social/linkedin.svg" width="32" height="32" alt="Linkedin" />
+ </a>
 </div>
 
 <!-- Frontend Development. -->
