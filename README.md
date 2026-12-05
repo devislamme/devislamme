@@ -37,6 +37,7 @@
  <img src="./assets/icons/frontend/html5.svg" width="32" height="32" alt="HTML5" />
  <img src="./assets/icons/frontend/css3.svg" width="32" height="32" alt="CSS3" />
  <img src="./assets/icons/frontend/javascript.svg" width="32" height="32" alt="Javascript" />
+ <img src="./assets/icons/frontend/react.svg" width="32" height="32" alt="React" />
 </div>
 
 <!-- Break. -->
