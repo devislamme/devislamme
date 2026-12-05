@@ -15,6 +15,18 @@
  <img src="https://img.shields.io/github/followers/devislamme" alt="GitHub followers" />
 </p>
 
+<!-- Break. -->
+<br />
+
+<!-- Connect. -->
+<h2 align="left">Connect with me:</h2>
+
+<div align="left" width="100%">
+ <a href="mailto:devislam.me@gmail.com" target="_blank">
+  <img src="./assets/icons/social/gmail.svg" width="32" height="32" alt="Gmail" />
+ </a>
+</div>
+
 <!-- Frontend Development. -->
 <h3 align="left">Frontend Development:</h3>
 
