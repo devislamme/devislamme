@@ -55,6 +55,13 @@
   <img src="./assets/icons/languages/javascript.svg" width="32" height="32" alt="Javascript" />
 </div>
 
+<!-- Tools & Utilities. -->
+<h3 align="left">Tools & Utilities:</h3>
+
+<div align="left">
+  <img src="./assets/icons/tools/git.svg" width="32" height="32" alt="Git" />
+</div>
+
 <!-- Break. -->
 <br />
 
