@@ -60,6 +60,7 @@
 
 <div align="left">
   <img src="./assets/icons/tools/git.svg" width="32" height="32" alt="Git" />
+  <img src="./assets/icons/tools/github.svg" width="32" height="32" alt="Github" />
 </div>
 
 <!-- Break. -->
