@@ -4,11 +4,6 @@
 <!-- Bio. -->
 <p align="center">Software Engineer focused on building products and crafting thoughtful user experiences.</p>
 
-<!-- Skills. -->
-<h2 align="left">* Core Skill Set:</h2>
-
-<p>A focused overview of technical and professional skills developed through hands-on experience, continuous learning, and real-world problem solving.</p>
-
 <!-- Shields. -->
 <p align="center">
  <img src="https://komarev.com/ghpvc/?username=devislamme&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -30,6 +25,11 @@
  </a>
 </div>
 
+<!-- Skills. -->
+<h2 align="left">* Core Skill Set:</h2>
+
+<p>A focused overview of technical and professional skills developed through hands-on experience, continuous learning, and real-world problem solving.</p>
+
 <!-- Frontend Development. -->
 <h3 align="left">Frontend Development:</h3>
 
@@ -39,6 +39,13 @@
  <img src="./assets/icons/frontend/javascript.svg" width="32" height="32" alt="Javascript" />
  <img src="./assets/icons/frontend/react.svg" width="32" height="32" alt="React" />
  <img src="./assets/icons/frontend/nextjs.svg" width="32" height="32" alt="Next.js" />
+</div>
+
+<!-- Backend Development. -->
+<h3 align="left">Backend Development:</h3>
+
+<div align="left">
+ <img src="./assets/icons/backend/supabase.svg" width="32" height="32" alt="HTML5" />
 </div>
 
 <!-- Break. -->
