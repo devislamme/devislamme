@@ -48,6 +48,13 @@
  <img src="./assets/icons/backend/supabase.svg" width="32" height="32" alt="HTML5" />
 </div>
 
+<!-- Programming Languages. -->
+<h3 align="left">Programming Languages:</h3>
+
+<div align="left">
+  <img src="./assets/icons/languages/javascript.svg" width="32" height="32" alt="Javascript" />
+</div>
+
 <!-- Break. -->
 <br />
 
