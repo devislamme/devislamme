@@ -63,6 +63,7 @@
   <img src="./assets/icons/tools/github.svg" width="32" height="32" alt="Github" />
   <img src="./assets/icons/tools/normalizedotcss.svg" width="32" height="32" alt="Normalize.css" />
   <img src="./assets/icons/tools/vitejs.svg" width="32" height="32" alt="vitejs" />
+  <img src="./assets/icons/tools/prettier.svg" width="32" height="32" alt="Prettier" />
 </div>
 
 <!-- Break. -->
