@@ -66,6 +66,7 @@
   <img src="./assets/icons/tools/prettier.svg" width="32" height="32" alt="Prettier" />
   <img src="./assets/icons/tools/eslint.svg" width="32" height="32" alt="ESLint" />
   <img src="./assets/icons/tools/markdown.svg" width="32" height="32" alt="Markdown" />
+  <img src="./assets/icons/tools/sublime-text.svg" width="32" height="32" alt="Sublime Text" />
 </div>
 
 <!-- Break. -->
