@@ -65,6 +65,7 @@
   <img src="./assets/icons/tools/vitejs.svg" width="32" height="32" alt="vitejs" />
   <img src="./assets/icons/tools/prettier.svg" width="32" height="32" alt="Prettier" />
   <img src="./assets/icons/tools/eslint.svg" width="32" height="32" alt="ESLint" />
+  <img src="./assets/icons/tools/markdown.svg" width="32" height="32" alt="Markdown" />
 </div>
 
 <!-- Break. -->
