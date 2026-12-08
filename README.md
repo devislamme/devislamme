@@ -79,6 +79,13 @@
   <img src="./assets/icons/tools/pwa.svg" width="32" height="32" alt="PWA" />
 </div>
 
+<!-- DevOps. -->
+<h3 align="left">DevOps:</h3>
+
+<div align="left">
+<img src="./assets/icons/devops/linux.svg" width="32" height="32" alt="Linux" />
+</div>
+
 <!-- Break. -->
 <br />
 
