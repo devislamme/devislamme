@@ -64,6 +64,7 @@
   <img src="./assets/icons/tools/github.svg" width="32" height="32" alt="Github" />
   <img src="./assets/icons/tools/github-copilot.svg" width="32" height="32" alt="Github Copilot" />
   <img src="./assets/icons/tools/github-actions.svg" width="32" height="32" alt="Github Actions" />
+  <img src="./assets/icons/tools/github-pages.svg" width="32" height="32" alt="Github Pages" />
   <img src="./assets/icons/tools/normalizedotcss.svg" width="32" height="32" alt="Normalize.css" />
   <img src="./assets/icons/tools/vitejs.svg" width="32" height="32" alt="vitejs" />
   <img src="./assets/icons/tools/prettier.svg" width="32" height="32" alt="Prettier" />
