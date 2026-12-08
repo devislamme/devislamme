@@ -73,6 +73,7 @@
   <img src="./assets/icons/tools/markdown.svg" width="32" height="32" alt="Markdown" />
   <img src="./assets/icons/tools/sublime-text.svg" width="32" height="32" alt="Sublime Text" />
   <img src="./assets/icons/tools/visual-studio-code.svg" width="32" height="32" alt="Visual Studio Code" />
+  <img src="./assets/icons/tools/githubcodespaces.svg" width="32" height="32" alt="Github Code Spaces" />
   <img src="./assets/icons/tools/code-blocks.svg" width="32" height="32" alt="Code Blocks" />
   <img src="./assets/icons/tools/babel.svg" width="32" height="32" alt="Babel" />
 </div>
