@@ -76,6 +76,7 @@
   <img src="./assets/icons/tools/githubcodespaces.svg" width="32" height="32" alt="Github Code Spaces" />
   <img src="./assets/icons/tools/code-blocks.svg" width="32" height="32" alt="Code Blocks" />
   <img src="./assets/icons/tools/babel.svg" width="32" height="32" alt="Babel" />
+  <img src="./assets/icons/tools/pwa.svg" width="32" height="32" alt="PWA" />
 </div>
 
 <!-- Break. -->
