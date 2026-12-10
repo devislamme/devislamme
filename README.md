@@ -78,6 +78,7 @@
   <img src="./assets/icons/tools/babel.svg" width="32" height="32" alt="Babel" />
   <img src="./assets/icons/tools/pwa.svg" width="32" height="32" alt="PWA" />
   <img src="./assets/icons/tools/rollupjs.svg" width="32" height="32" alt="Rollup.js" />
+  <img src="./assets/icons/tools/webpack.svg" width="32" height="32" alt="Webpack" />
 </div>
 
 <!-- DevOps. -->
