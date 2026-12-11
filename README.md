@@ -81,6 +81,7 @@
   <img src="./assets/icons/tools/rollupjs.svg" width="32" height="32" alt="Rollup.js" />
   <img src="./assets/icons/tools/webpack.svg" width="32" height="32" alt="Webpack" />
   <img src="./assets/icons/tools/react-hook-form.svg" width="32" height="32" alt="React Hook Form" />
+  <img src="./assets/icons/tools/react-query.svg" width="32" height="32" alt="React Query" />
 </div>
 
 <!-- DevOps. -->
