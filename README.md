@@ -68,6 +68,7 @@
   <img src="./assets/icons/tools/github-pages.svg" width="32" height="32" alt="Github Pages" />
   <img src="./assets/icons/tools/normalizedotcss.svg" width="32" height="32" alt="Normalize.css" />
   <img src="./assets/icons/tools/vitejs.svg" width="32" height="32" alt="vitejs" />
+  <img src="./assets/icons/tools/create-react-app.svg" width="32" height="32" alt="Create React App" />
   <img src="./assets/icons/tools/prettier.svg" width="32" height="32" alt="Prettier" />
   <img src="./assets/icons/tools/eslint.svg" width="32" height="32" alt="ESLint" />
   <img src="./assets/icons/tools/markdown.svg" width="32" height="32" alt="Markdown" />
