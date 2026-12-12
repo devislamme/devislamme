@@ -94,6 +94,13 @@
 <img src="./assets/icons/devops/npm.svg" width="32" height="32" alt="NPM" />
 </div>
 
+<!-- Browsers. -->
+<h3 align="left">Browsers:</h3>
+
+<div align="left">
+  <img src="./assets/icons/browsers/chrome.svg" width="32" height="32" alt="Google Chrome" />
+</div>
+
 <!-- Break. -->
 <br />
 
