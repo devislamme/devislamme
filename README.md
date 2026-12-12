@@ -99,6 +99,7 @@
 
 <div align="left">
   <img src="./assets/icons/browsers/chrome.svg" width="32" height="32" alt="Google Chrome" />
+  <img src="./assets/icons/browsers/brave-browser.svg" width="32" height="32" alt="Brave Browser" />
 </div>
 
 <!-- Break. -->
