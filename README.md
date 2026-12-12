@@ -39,6 +39,7 @@
  <img src="./assets/icons/frontend/javascript.svg" width="32" height="32" alt="Javascript" />
  <img src="./assets/icons/frontend/react.svg" width="32" height="32" alt="React" />
  <img src="./assets/icons/frontend/nextjs.svg" width="32" height="32" alt="Next.js" />
+ <img src="./assets/icons/frontend/tailwindcss.svg" width="32" height="32" alt="Tailwindcss" />
 </div>
 
 <!-- Backend Development. -->
