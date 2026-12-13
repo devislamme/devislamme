@@ -54,6 +54,7 @@
 
 <div align="left">
   <img src="./assets/icons/languages/javascript.svg" width="32" height="32" alt="Javascript" />
+  <img src="./assets/icons/languages/typescript.svg" width="32" height="32" alt="Typescript" />
 </div>
 
 <!-- Tools & Utilities. -->
