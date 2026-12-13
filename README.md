@@ -47,6 +47,7 @@
 
 <div align="left">
  <img src="./assets/icons/backend/supabase.svg" width="32" height="32" alt="HTML5" />
+ <img src="./assets/icons/backend/nodejs.svg" width="32" height="32" alt="Node.js" />
 </div>
 
 <!-- Programming Languages. -->
