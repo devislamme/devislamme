@@ -91,6 +91,7 @@
   <img src="./assets/icons/tools/react-hook-form.svg" width="32" height="32" alt="React Hook Form" />
   <img src="./assets/icons/tools/react-query.svg" width="32" height="32" alt="React Query" />
   <img src="./assets/icons/tools/react-router.svg" width="32" height="32" alt="React Router" />
+  <img src="./assets/icons/tools/Redux.svg" width="32" height="32" alt="Redux" />
 </div>
 
 <!-- DevOps. -->
