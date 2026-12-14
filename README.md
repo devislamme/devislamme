@@ -40,6 +40,7 @@
  <img src="./assets/icons/frontend/react.svg" width="32" height="32" alt="React" />
  <img src="./assets/icons/frontend/nextjs.svg" width="32" height="32" alt="Next.js" />
  <img src="./assets/icons/frontend/tailwindcss.svg" width="32" height="32" alt="Tailwindcss" />
+ <img src="./assets/icons/frontend/css-modules.svg" width="32" height="32" alt="CSS Modules" />
 </div>
 
 <!-- Backend Development. -->
