@@ -41,6 +41,7 @@
  <img src="./assets/icons/frontend/nextjs.svg" width="32" height="32" alt="Next.js" />
  <img src="./assets/icons/frontend/tailwindcss.svg" width="32" height="32" alt="Tailwindcss" />
  <img src="./assets/icons/frontend/css-modules.svg" width="32" height="32" alt="CSS Modules" />
+ <img src="./assets/icons/frontend/sass.svg" width="32" height="32" alt="Sass" />
 </div>
 
 <!-- Backend Development. -->
