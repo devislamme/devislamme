@@ -94,6 +94,7 @@
   <img src="./assets/icons/tools/react-router.svg" width="32" height="32" alt="React Router" />
   <img src="./assets/icons/tools/Redux.svg" width="32" height="32" alt="Redux" />
   <img src="./assets/icons/tools/vercel.svg" width="32" height="32" alt="Vercel" />
+  <img src="./assets/icons/tools/netlify.svg" width="32" height="32" alt="Netlify" />
 </div>
 
 <!-- DevOps. -->
