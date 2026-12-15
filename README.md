@@ -106,6 +106,7 @@
 <img src="./assets/icons/devops/debian.svg" width="32" height="32" alt="Debian" />
 <img src="./assets/icons/devops/gnome.svg" width="32" height="32" alt="Gnome" />
 <img src="./assets/icons/devops/gnome-terminal.svg" width="32" height="32" alt="Gnome Terminal" />
+<img src="./assets/icons/devops/kali-linux.svg" width="32" height="32" alt="Kali Linux" />
 </div>
 
 <!-- Browsers. -->
