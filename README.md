@@ -105,6 +105,7 @@
 <img src="./assets/icons/devops/npm.svg" width="32" height="32" alt="NPM" />
 <img src="./assets/icons/devops/debian.svg" width="32" height="32" alt="Debian" />
 <img src="./assets/icons/devops/gnome.svg" width="32" height="32" alt="Gnome" />
+<img src="./assets/icons/devops/gnome-terminal.svg" width="32" height="32" alt="Gnome Terminal" />
 </div>
 
 <!-- Browsers. -->
