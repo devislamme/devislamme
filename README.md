@@ -101,6 +101,7 @@
   <img src="./assets/icons/tools/kde-plasma.svg" width="32" height="32" alt="KDA Plasma" />
   <img src="./assets/icons/tools/neovim.svg" width="32" height="32" alt="Neovim" />
   <img src="./assets/icons/tools/notepadplusplus.svg" width="32" height="32" alt="Notepad++" />
+  <img src="./assets/icons/tools/notion.svg" width="32" height="32" alt="Notion" />
 </div>
 
 <!-- DevOps. -->
