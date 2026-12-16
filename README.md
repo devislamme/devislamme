@@ -97,6 +97,7 @@
   <img src="./assets/icons/tools/netlify.svg" width="32" height="32" alt="Netlify" />
   <img src="./assets/icons/tools/dotenv.svg" width="32" height="32" alt=".Env" />
   <img src="./assets/icons/tools/emacs.svg" width="32" height="32" alt="Emacs" />
+  <img src="./assets/icons/tools/gnu-nano.svg" width="32" height="32" alt="GNU Nano" />
 </div>
 
 <!-- DevOps. -->
