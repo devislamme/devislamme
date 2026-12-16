@@ -99,6 +99,7 @@
   <img src="./assets/icons/tools/emacs.svg" width="32" height="32" alt="Emacs" />
   <img src="./assets/icons/tools/gnu-nano.svg" width="32" height="32" alt="GNU Nano" />
   <img src="./assets/icons/tools/kde-plasma.svg" width="32" height="32" alt="KDA Plasma" />
+  <img src="./assets/icons/tools/neovim.svg" width="32" height="32" alt="Neovim" />
 </div>
 
 <!-- DevOps. -->
