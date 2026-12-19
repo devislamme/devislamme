@@ -105,6 +105,7 @@
   <img src="./assets/icons/tools/vim.svg" width="32" height="32" alt="Vim" />
   <img src="./assets/icons/tools/overleaf.svg" width="32" height="32" alt="Overleaf" />
   <img src="./assets/icons/tools/namecheap.svg" width="32" height="32" alt="Namecheap" />
+  <img src="./assets/icons/tools/figma.svg" width="32" height="32" alt="Figma" />
 </div>
 
 <!-- DevOps. -->
