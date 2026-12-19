@@ -103,6 +103,7 @@
   <img src="./assets/icons/tools/notepadplusplus.svg" width="32" height="32" alt="Notepad++" />
   <img src="./assets/icons/tools/notion.svg" width="32" height="32" alt="Notion" />
   <img src="./assets/icons/tools/vim.svg" width="32" height="32" alt="Vim" />
+  <img src="./assets/icons/tools/overleaf.svg" width="32" height="32" alt="Overleaf" />
 </div>
 
 <!-- DevOps. -->
