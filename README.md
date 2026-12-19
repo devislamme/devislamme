@@ -104,6 +104,7 @@
   <img src="./assets/icons/tools/notion.svg" width="32" height="32" alt="Notion" />
   <img src="./assets/icons/tools/vim.svg" width="32" height="32" alt="Vim" />
   <img src="./assets/icons/tools/overleaf.svg" width="32" height="32" alt="Overleaf" />
+  <img src="./assets/icons/tools/namecheap.svg" width="32" height="32" alt="Namecheap" />
 </div>
 
 <!-- DevOps. -->
